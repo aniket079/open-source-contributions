@@ -14,6 +14,8 @@ Thanks for contributing! Follow these steps exactly. This is the same process re
 
   The email must match your GitHub account (needed for the sign-off below).
 
+
+
 ## 2. Find and claim an issue
 
 1. Open the **Issues** tab and look for the label `good first issue`.
@@ -160,3 +162,5 @@ Before submitting, confirm:
 ## Code of conduct
 
 Be kind and respectful. Give feedback on the work, never the person. Help others when you can.
+
+## Shivam
